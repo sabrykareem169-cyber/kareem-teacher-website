@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الاستشارات | كريم صبري المرسي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <img src="assets/img/teacher.jpg" alt="كريم صبري" class="logo-img">
+          <div class="logo-text">
+            كريم صبري
+            <span>مدرس تاريخ وجغرافيا</span>
+          </div>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="القائمة">☰</button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+          <li><a href="about.html" class="nav-link">عني</a></li>
+          <li><a href="booking.html" class="nav-link">حجز الدروس</a></li>
+          <li><a href="consultations.html" class="nav-link active">الاستشارات</a></li>
+          <li><a href="certificates.html" class="nav-link">الشهادات</a></li>
+          <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>الاستشارات التعليمية</h1>
+      <p>جلسات استشارية لمساعدة الطلاب وأولياء الأمور على تحقيق أفضل النتائج</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>ماذا تقدم الاستشارة؟</h2>
+        <p>استشارات فردية مخصصة حسب حالة الطالب</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon">📋</div>
+          <h3>تقييم المستوى</h3>
+          <p>تحليل نقاط القوة والضعف في مادتي التاريخ والجغرافيا ووضع خطة واضحة للتحسين.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🗓️</div>
+          <h3>خطة دراسية</h3>
+          <p>تصميم جدول مذاكرة مناسب للطالب مع تحديد الأولويات حسب قرب الامتحانات.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">👨‍👩‍👧</div>
+          <h3>توجيه لأولياء الأمور</h3>
+          <p>نصائح عملية لكيفية دعم الطالب في المنزل ومتابعة تقدمه دون ضغط زائد.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎯</div>
+          <h3>استراتيجية الامتحانات</h3>
+          <p>طرق الإجابة الصحيحة، إدارة الوقت في اللجنة، وتجنب الأخطاء الشائعة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-title">
+        <h2>اطلب استشارة</h2>
+        <p>املأ النموذج وسنتواصل معك لتحديد موعد الجلسة</p>
+      </div>
+      <div class="form-container">
+        <form id="consultForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">الاسم *</label>
+              <input type="text" id="name" name="name" required placeholder="اسمك الكامل">
+            </div>
+            <div class="form-group">
+              <label for="phone">رقم الهاتف / واتساب *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="01xxxxxxxxx">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="role">أنا *</label>
+              <select id="role" name="role" required>
+                <option value="">اختر</option>
+                <option value="طالب">طالب</option>
+                <option value="ولي-امر">ولي أمر</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="grade">الصف الدراسي</label>
+              <select id="grade" name="grade">
+                <option value="">اختر الصف</option>
+                <option value="اعدادي">إعدادي</option>
+                <option value="ثانوي">ثانوي</option>
+                <option value="اخرى">أخرى</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="topic">موضوع الاستشارة *</label>
+            <select id="topic" name="topic" required>
+              <option value="">اختر الموضوع</option>
+              <option value="تقييم-مستوى">تقييم مستوى الطالب</option>
+              <option value="خطة-دراسية">وضع خطة دراسية</option>
+              <option value="مشكلة-تحصيل">مشكلة في التحصيل</option>
+              <option value="استعداد-امتحانات">الاستعداد للامتحانات</option>
+              <option value="اخرى">أخرى</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="details">تفاصيل إضافية</label>
+            <textarea id="details" name="details" placeholder="اشرح باختصار ما تحتاجه من الاستشارة..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">إرسال طلب الاستشارة</button>
+        </form>
+        <div id="formSuccess" style="display:none;text-align:center;padding:30px 0;">
+          <div style="font-size:3rem;margin-bottom:15px;">✅</div>
+          <h3 style="color:#2d3748;margin-bottom:10px;">تم استلام طلبك بنجاح!</h3>
+          <p style="color:#4a5568;">سنتواصل معك قريباً لتحديد موعد الاستشارة. شكراً لثقتك.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>كريم صبري المرسي</h3>
+          <p>مدرس تاريخ وجغرافيا في المنصورة - طلخا. أساعد الطلاب على التفوق من خلال دروس منظمة واستشارات تعليمية.</p>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">عني</a></li>
+            <li><a href="booking.html">حجز الدروس</a></li>
+            <li><a href="consultations.html">الاستشارات</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>الخدمات</h4>
+          <ul class="footer-links">
+            <li><a href="booking.html">دروس خصوصية</a></li>
+            <li><a href="consultations.html">استشارات</a></li>
+            <li><a href="certificates.html">الشهادات</a></li>
+            <li><a href="contact.html">تواصل</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>تواصل</h4>
+          <ul class="footer-links">
+            <li>📍 المنصورة - طلخا</li>
+            <li>📱 واتساب متاح</li>
+            <li>✉️ عبر نموذج التواصل</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 كريم صبري محمد المرسي — جميع الحقوق محفوظة</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    menuToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => navMenu.classList.remove('active'));
+    });
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('consultForm').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
